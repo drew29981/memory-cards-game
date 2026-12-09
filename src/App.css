@@ -125,9 +125,9 @@
   }
 }
 
-.space-theme-selection {
-  display: flex;
-  width: fit-content;
-  height: fit-content;
-  background: url("./assets/medieval-cards/12-lantern.svg");
+.space,
+.medieval {
+  &:active {
+    opacity: 0.9;
+  }
 }
