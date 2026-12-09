@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+<defs>
+  <linearGradient id="bg-skull" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0" stop-color="#495057"/><stop offset="1" stop-color="#0a0a0a"/>
+  </linearGradient>
+  <radialGradient id="lt-skull" cx="0.5" cy="0.48" r="0.6">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="0.6" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity="0.45"/>
+  </radialGradient>
+  <pattern id="tx-skull" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#000" stroke-opacity="0.06" stroke-width="3"/>
+  </pattern>
+</defs>
+<rect width="300" height="400" rx="20" fill="url(#bg-skull)"/>
+<rect width="300" height="400" rx="20" fill="url(#tx-skull)"/>
+<rect width="300" height="400" rx="20" fill="url(#lt-skull)"/>
+<rect x="9" y="9" width="282" height="382" rx="14" fill="none" stroke="#d4a537" stroke-width="3.5"/>
+<rect x="17" y="17" width="266" height="366" rx="9" fill="none" stroke="#d4a537" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="16" y="16" width="12" height="12" fill="#d4a537" transform="rotate(45 22 22)"/><rect x="272" y="16" width="12" height="12" fill="#d4a537" transform="rotate(45 278 22)"/><rect x="16" y="372" width="12" height="12" fill="#d4a537" transform="rotate(45 22 378)"/><rect x="272" y="372" width="12" height="12" fill="#d4a537" transform="rotate(45 278 378)"/>
+<g transform="translate(150,200)">
+<path d="M0,-80 C50,-80 66,-44 62,-10 C60,10 48,22 38,28 L38,54 C38,62 30,66 22,66 L-22,66 C-30,66 -38,62 -38,54 L-38,28 C-48,22 -60,10 -62,-10 C-66,-44 -50,-80 0,-80 Z" fill="#efe3c8" stroke="#9c8b66" stroke-width="3"/>
+<path d="M-34,-60 C-20,-72 0,-74 14,-70" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+<ellipse cx="-24" cy="-8" rx="17" ry="19" fill="#1a1410"/><ellipse cx="24" cy="-8" rx="17" ry="19" fill="#1a1410"/>
+<circle cx="-24" cy="-6" r="4" fill="#e85d04" opacity=".9"/><circle cx="24" cy="-6" r="4" fill="#e85d04" opacity=".9"/>
+<path d="M0,16 L-9,32 L9,32 Z" fill="#1a1410"/>
+<line x1="-22" y1="44" x2="-22" y2="66" stroke="#9c8b66" stroke-width="2.5"/><line x1="-11" y1="44" x2="-11" y2="66" stroke="#9c8b66" stroke-width="2.5"/><line x1="0" y1="44" x2="0" y2="66" stroke="#9c8b66" stroke-width="2.5"/><line x1="11" y1="44" x2="11" y2="66" stroke="#9c8b66" stroke-width="2.5"/><line x1="22" y1="44" x2="22" y2="66" stroke="#9c8b66" stroke-width="2.5"/>
+<line x1="-38" y1="44" x2="38" y2="44" stroke="#9c8b66" stroke-width="2.5"/></g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+<defs>
+  <linearGradient id="bg-potion" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0" stop-color="#2d6a4f"/><stop offset="1" stop-color="#081c15"/>
+  </linearGradient>
+  <radialGradient id="lt-potion" cx="0.5" cy="0.48" r="0.6">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="0.6" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity="0.45"/>
+  </radialGradient>
+  <pattern id="tx-potion" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#000" stroke-opacity="0.06" stroke-width="3"/>
+  </pattern>
+</defs>
+<rect width="300" height="400" rx="20" fill="url(#bg-potion)"/>
+<rect width="300" height="400" rx="20" fill="url(#tx-potion)"/>
+<rect width="300" height="400" rx="20" fill="url(#lt-potion)"/>
+<rect x="9" y="9" width="282" height="382" rx="14" fill="none" stroke="#d4a537" stroke-width="3.5"/>
+<rect x="17" y="17" width="266" height="366" rx="9" fill="none" stroke="#d4a537" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="16" y="16" width="12" height="12" fill="#d4a537" transform="rotate(45 22 22)"/><rect x="272" y="16" width="12" height="12" fill="#d4a537" transform="rotate(45 278 22)"/><rect x="16" y="372" width="12" height="12" fill="#d4a537" transform="rotate(45 22 378)"/><rect x="272" y="372" width="12" height="12" fill="#d4a537" transform="rotate(45 278 378)"/>
+<g transform="translate(150,200)">
+<defs><clipPath id="pot"><circle cx="0" cy="22" r="54"/></clipPath>
+<radialGradient id="liq" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#b9f6ca"/><stop offset="1" stop-color="#1b8a4a"/></radialGradient></defs>
+<circle cx="0" cy="22" r="72" fill="#69f0ae" opacity=".12"/>
+<rect x="-13" y="-62" width="26" height="36" fill="#d8f3ff" opacity=".55" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
+<circle cx="0" cy="22" r="54" fill="#d8f3ff" opacity=".35"/>
+<g clip-path="url(#pot)">
+  <rect x="-60" y="4" width="120" height="80" fill="url(#liq)"/>
+  <ellipse cx="0" cy="4" rx="56" ry="6" fill="#b9f6ca"/>
+  <circle cx="-18" cy="40" r="5" fill="#fff" opacity=".6"/><circle cx="10" cy="28" r="3.5" fill="#fff" opacity=".6"/>
+  <circle cx="22" cy="52" r="6" fill="#fff" opacity=".45"/>
+</g>
+<circle cx="0" cy="22" r="54" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="3"/>
+<path d="M-38,0 A42,42 0 0,1 -14,-26" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+<rect x="-17" y="-86" width="34" height="26" rx="5" fill="#7a4a26" stroke="#4a2b14" stroke-width="2"/>
+<path d="M-16,-56 Q0,-48 16,-56" fill="none" stroke="#d4a537" stroke-width="4"/></g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+<defs>
+  <linearGradient id="bg-scroll" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0" stop-color="#8b5e34"/><stop offset="1" stop-color="#2e1c0e"/>
+  </linearGradient>
+  <radialGradient id="lt-scroll" cx="0.5" cy="0.48" r="0.6">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="0.6" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity="0.45"/>
+  </radialGradient>
+  <pattern id="tx-scroll" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#000" stroke-opacity="0.06" stroke-width="3"/>
+  </pattern>
+</defs>
+<rect width="300" height="400" rx="20" fill="url(#bg-scroll)"/>
+<rect width="300" height="400" rx="20" fill="url(#tx-scroll)"/>
+<rect width="300" height="400" rx="20" fill="url(#lt-scroll)"/>
+<rect x="9" y="9" width="282" height="382" rx="14" fill="none" stroke="#d4a537" stroke-width="3.5"/>
+<rect x="17" y="17" width="266" height="366" rx="9" fill="none" stroke="#d4a537" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="16" y="16" width="12" height="12" fill="#d4a537" transform="rotate(45 22 22)"/><rect x="272" y="16" width="12" height="12" fill="#d4a537" transform="rotate(45 278 22)"/><rect x="16" y="372" width="12" height="12" fill="#d4a537" transform="rotate(45 22 378)"/><rect x="272" y="372" width="12" height="12" fill="#d4a537" transform="rotate(45 278 378)"/>
+<g transform="translate(150,200)">
+<rect x="-54" y="-66" width="108" height="132" fill="#f1e2b8" stroke="#a8894f" stroke-width="2.5"/>
+<line x1="-38" y1="-44" x2="38" y2="-44" stroke="#6b4f2a" stroke-width="3.5" stroke-linecap="round" opacity=".55"/><line x1="-38" y1="-28" x2="30" y2="-28" stroke="#6b4f2a" stroke-width="3.5" stroke-linecap="round" opacity=".55"/><line x1="-38" y1="-12" x2="38" y2="-12" stroke="#6b4f2a" stroke-width="3.5" stroke-linecap="round" opacity=".55"/><line x1="-38" y1="4" x2="20" y2="4" stroke="#6b4f2a" stroke-width="3.5" stroke-linecap="round" opacity=".55"/><line x1="-38" y1="20" x2="34" y2="20" stroke="#6b4f2a" stroke-width="3.5" stroke-linecap="round" opacity=".55"/>
+<path d="M-68,-80 h136 a10,10 0 0 1 0,20 h-136 a10,10 0 0 1 0,-20 Z" fill="#e0c98f" stroke="#a8894f" stroke-width="2.5"/>
+<path d="M-68,60 h136 a10,10 0 0 1 0,20 h-136 a10,10 0 0 1 0,-20 Z" fill="#e0c98f" stroke="#a8894f" stroke-width="2.5"/>
+<circle cx="-72" cy="-70" r="8" fill="#7a4a26"/><circle cx="72" cy="-70" r="8" fill="#7a4a26"/>
+<circle cx="-72" cy="70" r="8" fill="#7a4a26"/><circle cx="72" cy="70" r="8" fill="#7a4a26"/>
+<path d="M26,42 l-6,26 l10,-8 l6,10 l2,-26 Z" fill="#9d0208"/>
+<circle cx="30" cy="40" r="15" fill="#c1121f" stroke="#7a0b12" stroke-width="2.5"/>
+<polygon points="30,30 33,37 40,38 35,43 36,50 30,46 24,50 25,43 20,38 27,37" fill="#7a0b12"/></g>
+</svg>

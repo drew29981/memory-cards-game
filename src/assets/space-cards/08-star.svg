@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+<defs>
+  <linearGradient id="bg-star" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#A044FF"/><stop offset="1" stop-color="#5F3DC4"/>
+  </linearGradient>
+  <radialGradient id="glow-star" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect x="0" y="0" width="300" height="400" rx="24" fill="url(#bg-star)"/>
+<circle cx="150" cy="205" r="125" fill="url(#glow-star)"/>
+<circle cx="104.2" cy="74.3" r="2.0" fill="#fff" opacity="0.38"/><circle cx="35.1" cy="202.7" r="1.1" fill="#fff" opacity="0.55"/><circle cx="38.2" cy="52.7" r="1.7" fill="#fff" opacity="0.72"/><circle cx="52.2" cy="100.4" r="2.0" fill="#fff" opacity="0.78"/><circle cx="273.8" cy="36.8" r="2.4" fill="#fff" opacity="0.48"/><circle cx="57.5" cy="62.4" r="1.5" fill="#fff" opacity="0.72"/><circle cx="162.4" cy="42.6" r="1.1" fill="#fff" opacity="0.44"/>
+<rect x="10" y="10" width="280" height="380" rx="17" fill="none" stroke="#fff" stroke-opacity="0.45" stroke-width="2.5"/>
+<g transform="translate(150,205)">
+<polygon points="0.0,-80.0 20.0,-27.5 76.1,-24.7 32.3,10.5 47.0,64.7 0.0,34.0 -47.0,64.7 -32.3,10.5 -76.1,-24.7 -20.0,-27.5" fill="#ffe066" stroke="#ffe066" stroke-width="14" stroke-linejoin="round"/>
+<polygon points="0.0,-80.0 20.0,-27.5 76.1,-24.7 32.3,10.5 47.0,64.7 0.0,34.0 -47.0,64.7 -32.3,10.5 -76.1,-24.7 -20.0,-27.5" fill="none" stroke="#fab005" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="-15" cy="-2" r="6" fill="#5f3dc4"/><circle cx="15" cy="-2" r="6" fill="#5f3dc4"/>
+<path d="M-12,16 Q0,26 12,16" fill="none" stroke="#5f3dc4" stroke-width="4.5" stroke-linecap="round"/>
+<polygon points="-70.9,-77.1 -74.0,-70.0 -70.9,-62.9 -78.0,-66.0 -85.1,-62.9 -82.0,-70.0 -85.1,-77.1 -78.0,-74.0" fill="#fff"/>
+<polygon points="85.1,56.9 82.0,64.0 85.1,71.1 78.0,68.0 70.9,71.1 74.0,64.0 70.9,56.9 78.0,60.0" fill="#fff"/></g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+<defs>
+  <linearGradient id="bg-shield" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0" stop-color="#9b2226"/><stop offset="1" stop-color="#3d0a0c"/>
+  </linearGradient>
+  <radialGradient id="lt-shield" cx="0.5" cy="0.48" r="0.6">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="0.6" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity="0.45"/>
+  </radialGradient>
+  <pattern id="tx-shield" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#000" stroke-opacity="0.06" stroke-width="3"/>
+  </pattern>
+</defs>
+<rect width="300" height="400" rx="20" fill="url(#bg-shield)"/>
+<rect width="300" height="400" rx="20" fill="url(#tx-shield)"/>
+<rect width="300" height="400" rx="20" fill="url(#lt-shield)"/>
+<rect x="9" y="9" width="282" height="382" rx="14" fill="none" stroke="#d4a537" stroke-width="3.5"/>
+<rect x="17" y="17" width="266" height="366" rx="9" fill="none" stroke="#d4a537" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="16" y="16" width="12" height="12" fill="#d4a537" transform="rotate(45 22 22)"/><rect x="272" y="16" width="12" height="12" fill="#d4a537" transform="rotate(45 278 22)"/><rect x="16" y="372" width="12" height="12" fill="#d4a537" transform="rotate(45 22 378)"/><rect x="272" y="372" width="12" height="12" fill="#d4a537" transform="rotate(45 278 378)"/>
+<g transform="translate(150,200)">
+<defs><clipPath id="shc"><path d="M-62,-72 L62,-72 L62,-12 C62,40 28,70 0,92 C-28,70 -62,40 -62,-12 Z"/></clipPath></defs>
+<g clip-path="url(#shc)">
+  <rect x="-70" y="-80" width="70" height="180" fill="#e9dcc0"/>
+  <rect x="0" y="-80" width="70" height="180" fill="#1d3557"/>
+</g>
+<path d="M-62,-72 L62,-72 L62,-12 C62,40 28,70 0,92 C-28,70 -62,40 -62,-12 Z" fill="none" stroke="#d4a537" stroke-width="8" stroke-linejoin="round"/>
+<polygon points="0,-38 40,14 26,26 0,-8 -26,26 -40,14" fill="#d4a537" stroke="#8a6a1c" stroke-width="2"/>
+<circle cx="0" cy="48" r="9" fill="#d4a537" stroke="#8a6a1c" stroke-width="2"/></g>
+</svg>

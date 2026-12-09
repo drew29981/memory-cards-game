@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+<defs>
+  <linearGradient id="bg-candle" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0" stop-color="#11707f"/><stop offset="1" stop-color="#04262b"/>
+  </linearGradient>
+  <radialGradient id="lt-candle" cx="0.5" cy="0.48" r="0.6">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="0.6" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity="0.45"/>
+  </radialGradient>
+  <pattern id="tx-candle" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#000" stroke-opacity="0.06" stroke-width="3"/>
+  </pattern>
+</defs>
+<rect width="300" height="400" rx="20" fill="url(#bg-candle)"/>
+<rect width="300" height="400" rx="20" fill="url(#tx-candle)"/>
+<rect width="300" height="400" rx="20" fill="url(#lt-candle)"/>
+<rect x="9" y="9" width="282" height="382" rx="14" fill="none" stroke="#d4a537" stroke-width="3.5"/>
+<rect x="17" y="17" width="266" height="366" rx="9" fill="none" stroke="#d4a537" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="16" y="16" width="12" height="12" fill="#d4a537" transform="rotate(45 22 22)"/><rect x="272" y="16" width="12" height="12" fill="#d4a537" transform="rotate(45 278 22)"/><rect x="16" y="372" width="12" height="12" fill="#d4a537" transform="rotate(45 22 378)"/><rect x="272" y="372" width="12" height="12" fill="#d4a537" transform="rotate(45 278 378)"/>
+<g transform="translate(150,200)">
+<circle cx="0" cy="-58" r="46" fill="#ffd166" opacity=".14"/>
+<circle cx="0" cy="-58" r="26" fill="#ffd166" opacity=".2"/>
+<path d="M0,-90 C14,-70 12,-54 0,-48 C-12,-54 -14,-70 0,-90 Z" fill="#f77f00"/>
+<path d="M0,-78 C7,-66 6,-56 0,-52 C-6,-56 -7,-66 0,-78 Z" fill="#ffe8a3"/>
+<line x1="0" y1="-48" x2="0" y2="-38" stroke="#2b1d0e" stroke-width="3"/>
+<rect x="-22" y="-38" width="44" height="112" rx="4" fill="#f4ecd8" stroke="#c9b991" stroke-width="2.5"/>
+<path d="M-22,-34 Q-22,-38 -18,-38 L18,-38 Q22,-38 22,-34 L22,-20 Q16,-14 14,-2 Q11,-14 6,-22 Q0,-12 -4,6 Q-8,-16 -14,-22 Q-20,-14 -22,-20 Z" fill="#fffaf0"/>
+<circle cx="58" cy="72" r="15" fill="none" stroke="#d4a537" stroke-width="7"/>
+<ellipse cx="0" cy="78" rx="60" ry="14" fill="#d4a537" stroke="#8a6a1c" stroke-width="3"/>
+<ellipse cx="0" cy="74" rx="30" ry="6" fill="#8a6a1c" opacity=".5"/></g>
+</svg>

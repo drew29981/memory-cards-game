@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+<defs>
+  <linearGradient id="bg-sword" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0" stop-color="#4a6fa5"/><stop offset="1" stop-color="#16213e"/>
+  </linearGradient>
+  <radialGradient id="lt-sword" cx="0.5" cy="0.48" r="0.6">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="0.6" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity="0.45"/>
+  </radialGradient>
+  <pattern id="tx-sword" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#000" stroke-opacity="0.06" stroke-width="3"/>
+  </pattern>
+</defs>
+<rect width="300" height="400" rx="20" fill="url(#bg-sword)"/>
+<rect width="300" height="400" rx="20" fill="url(#tx-sword)"/>
+<rect width="300" height="400" rx="20" fill="url(#lt-sword)"/>
+<rect x="9" y="9" width="282" height="382" rx="14" fill="none" stroke="#d4a537" stroke-width="3.5"/>
+<rect x="17" y="17" width="266" height="366" rx="9" fill="none" stroke="#d4a537" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="16" y="16" width="12" height="12" fill="#d4a537" transform="rotate(45 22 22)"/><rect x="272" y="16" width="12" height="12" fill="#d4a537" transform="rotate(45 278 22)"/><rect x="16" y="372" width="12" height="12" fill="#d4a537" transform="rotate(45 22 378)"/><rect x="272" y="372" width="12" height="12" fill="#d4a537" transform="rotate(45 278 378)"/>
+<g transform="translate(150,200)">
+<polygon points="0,-104 11,-88 11,40 -11,40 -11,-88" fill="#dfe4ea" stroke="#8d99a6" stroke-width="2.5"/>
+<line x1="0" y1="-84" x2="0" y2="34" stroke="#8d99a6" stroke-width="3"/>
+<rect x="-46" y="40" width="92" height="12" rx="5" fill="#d4a537" stroke="#8a6a1c" stroke-width="2"/>
+<circle cx="-48" cy="46" r="8" fill="#d4a537" stroke="#8a6a1c" stroke-width="2"/>
+<circle cx="48" cy="46" r="8" fill="#d4a537" stroke="#8a6a1c" stroke-width="2"/>
+<rect x="-8" y="52" width="16" height="36" fill="#7a4a26"/>
+<line x1="-8" y1="55" x2="8" y2="61" stroke="#4a2b14" stroke-width="2.5"/><line x1="-8" y1="62" x2="8" y2="68" stroke="#4a2b14" stroke-width="2.5"/><line x1="-8" y1="69" x2="8" y2="75" stroke="#4a2b14" stroke-width="2.5"/><line x1="-8" y1="76" x2="8" y2="82" stroke="#4a2b14" stroke-width="2.5"/><line x1="-8" y1="83" x2="8" y2="89" stroke="#4a2b14" stroke-width="2.5"/>
+<circle cx="0" cy="96" r="11" fill="#d4a537" stroke="#8a6a1c" stroke-width="2"/>
+<circle cx="0" cy="96" r="4" fill="#c1121f"/></g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+<defs>
+  <linearGradient id="bg-lantern" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0" stop-color="#2f2b6b"/><stop offset="1" stop-color="#0c0a24"/>
+  </linearGradient>
+  <radialGradient id="lt-lantern" cx="0.5" cy="0.48" r="0.6">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="0.6" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity="0.45"/>
+  </radialGradient>
+  <pattern id="tx-lantern" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#000" stroke-opacity="0.06" stroke-width="3"/>
+  </pattern>
+</defs>
+<rect width="300" height="400" rx="20" fill="url(#bg-lantern)"/>
+<rect width="300" height="400" rx="20" fill="url(#tx-lantern)"/>
+<rect width="300" height="400" rx="20" fill="url(#lt-lantern)"/>
+<rect x="9" y="9" width="282" height="382" rx="14" fill="none" stroke="#d4a537" stroke-width="3.5"/>
+<rect x="17" y="17" width="266" height="366" rx="9" fill="none" stroke="#d4a537" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="16" y="16" width="12" height="12" fill="#d4a537" transform="rotate(45 22 22)"/><rect x="272" y="16" width="12" height="12" fill="#d4a537" transform="rotate(45 278 22)"/><rect x="16" y="372" width="12" height="12" fill="#d4a537" transform="rotate(45 22 378)"/><rect x="272" y="372" width="12" height="12" fill="#d4a537" transform="rotate(45 278 378)"/>
+<g transform="translate(150,200)">
+<circle cx="0" cy="-4" r="78" fill="#ffd166" opacity=".12"/>
+<circle cx="0" cy="-92" r="11" fill="none" stroke="#4a4f57" stroke-width="5"/>
+<polygon points="-22,-80 22,-80 40,-58 -40,-58" fill="#4a4f57" stroke="#22262b" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="-34" y="-58" width="68" height="104" fill="#ffd166" opacity=".9"/>
+<rect x="-34" y="-58" width="68" height="104" fill="url(#lglow)"/>
+<defs><radialGradient id="lglow" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#fff8dc"/><stop offset="1" stop-color="#f77f00" stop-opacity=".6"/></radialGradient></defs>
+<path d="M0,-30 C14,-10 12,6 0,12 C-12,6 -14,-10 0,-30 Z" fill="#f77f00"/>
+<path d="M0,-16 C6,-6 5,4 0,8 C-5,4 -6,-6 0,-16 Z" fill="#fff"/>
+<rect x="-6" y="12" width="12" height="20" fill="#f4ecd8"/>
+<rect x="-34" y="-58" width="68" height="104" fill="none" stroke="#4a4f57" stroke-width="6"/>
+<line x1="0" y1="-58" x2="0" y2="-36" stroke="#4a4f57" stroke-width="4"/>
+<line x1="-34" y1="-6" x2="34" y2="-6" stroke="#4a4f57" stroke-width="3" opacity=".6"/>
+<polygon points="-42,46 42,46 34,64 -34,64" fill="#4a4f57" stroke="#22262b" stroke-width="2.5" stroke-linejoin="round"/></g>
+</svg>

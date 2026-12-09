@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+<defs>
+  <linearGradient id="bg-key" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0" stop-color="#9d2771"/><stop offset="1" stop-color="#2e0a22"/>
+  </linearGradient>
+  <radialGradient id="lt-key" cx="0.5" cy="0.48" r="0.6">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="0.6" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity="0.45"/>
+  </radialGradient>
+  <pattern id="tx-key" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#000" stroke-opacity="0.06" stroke-width="3"/>
+  </pattern>
+</defs>
+<rect width="300" height="400" rx="20" fill="url(#bg-key)"/>
+<rect width="300" height="400" rx="20" fill="url(#tx-key)"/>
+<rect width="300" height="400" rx="20" fill="url(#lt-key)"/>
+<rect x="9" y="9" width="282" height="382" rx="14" fill="none" stroke="#d4a537" stroke-width="3.5"/>
+<rect x="17" y="17" width="266" height="366" rx="9" fill="none" stroke="#d4a537" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="16" y="16" width="12" height="12" fill="#d4a537" transform="rotate(45 22 22)"/><rect x="272" y="16" width="12" height="12" fill="#d4a537" transform="rotate(45 278 22)"/><rect x="16" y="372" width="12" height="12" fill="#d4a537" transform="rotate(45 22 378)"/><rect x="272" y="372" width="12" height="12" fill="#d4a537" transform="rotate(45 278 378)"/>
+<g transform="translate(150,200)"><g transform="rotate(30)">
+<circle cx="0" cy="-62" r="28" fill="none" stroke="#d4a537" stroke-width="12"/>
+<circle cx="0" cy="-62" r="28" fill="none" stroke="#8a6a1c" stroke-width="2" opacity=".6"/>
+<circle cx="0" cy="-62" r="8" fill="#d4a537" stroke="#8a6a1c" stroke-width="2"/>
+<rect x="-7" y="-36" width="14" height="124" rx="3" fill="#d4a537" stroke="#8a6a1c" stroke-width="2"/>
+<rect x="-12" y="-30" width="24" height="10" rx="3" fill="#d4a537" stroke="#8a6a1c" stroke-width="2"/>
+<path d="M7,52 h26 v10 h-12 v8 h12 v14 h-26 Z" fill="#d4a537" stroke="#8a6a1c" stroke-width="2" stroke-linejoin="round"/>
+<line x1="-2" y1="-26" x2="-2" y2="80" stroke="#f2d27a" stroke-width="3" opacity=".7"/>
+</g></g>
+</svg>
