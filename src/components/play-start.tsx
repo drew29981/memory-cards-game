@@ -57,6 +57,7 @@ const Start = (theme: Theme) => {
     return saved ? Number(saved) : null;
   });
   const won = matchedCards.length === deck.length;
+  const [closed, setClosed] = useState(false);
 
   function playAgain() {
     setDeck(newDeck(faces));
@@ -65,6 +66,7 @@ const Start = (theme: Theme) => {
     setMoves([0, 0]);
     setPairs([0, 0]);
     setTurn(0);
+    setClosed(false);
   }
 
   function flip(i: number) {
@@ -195,13 +197,25 @@ const Start = (theme: Theme) => {
           );
         })}
       </section>
-      {won && (
-        <div className="absolute top-full mt-4 flex w-full flex-col items-center gap-2">
-          <p className="text-(--text-h)">{winMessage()}</p>
+      {won && !closed && (
+        <div className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-3 rounded-lg bg-(--bg)/30 backdrop-blur-sm">
+          <button
+            type="button"
+            aria-label="Close"
+            onClick={() => {
+              setClosed(true);
+            }}
+            className="absolute top-2 right-2 flex size-8 cursor-pointer items-center justify-center rounded-md border border-(--border) bg-(--bg) text-lg text-(--text-h) transition hover:bg-(--text-h) hover:text-(--bg) active:scale-95"
+          >
+            ✕
+          </button>
+          <p className="px-4 text-center text-xl font-semibold text-(--text-h)">
+            {winMessage()}
+          </p>
           <button
             type="button"
             onClick={playAgain}
-            className="cursor-pointer rounded-md border border-(--border) px-6 py-2 font-semibold text-(--text-h) transition active:scale-95"
+            className="cursor-pointer rounded-md border border-(--border) bg-(--bg) px-6 py-2 font-semibold text-(--text-h) transition active:scale-95"
           >
             Play again
           </button>
