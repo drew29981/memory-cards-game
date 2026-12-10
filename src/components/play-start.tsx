@@ -40,6 +40,7 @@ function newDeck(faces: string[]) {
 
 interface Theme {
   id: string;
+  players: number;
   onBack: () => void;
 }
 const Start = (theme: Theme) => {
@@ -47,7 +48,9 @@ const Start = (theme: Theme) => {
   const [deck, setDeck] = useState(() => newDeck(faces));
   const [activeCards, setActiveCards] = useState<number[]>([]);
   const [matchedCards, setMatchedCards] = useState<number[]>([]);
-  const [moves, setMoves] = useState(0);
+  const [moves, setMoves] = useState([0, 0]);
+  const [pairs, setPairs] = useState([0, 0]);
+  const [turn, setTurn] = useState(0);
   const bestKey = `best-${theme.id}`;
   const [best, setBest] = useState<number | null>(() => {
     const saved = localStorage.getItem(bestKey);
@@ -59,7 +62,9 @@ const Start = (theme: Theme) => {
     setDeck(newDeck(faces));
     setActiveCards([]);
     setMatchedCards([]);
-    setMoves(0);
+    setMoves([0, 0]);
+    setPairs([0, 0]);
+    setTurn(0);
   }
 
   function flip(i: number) {
@@ -74,50 +79,102 @@ const Start = (theme: Theme) => {
     setActiveCards(next);
     if (next.length < 2) return;
 
-    const newMoves = moves + 1;
+    const newMoves = [...moves];
+    newMoves[turn]++;
     setMoves(newMoves);
     const [a, b] = next;
     if (deck[a] === deck[b]) {
       const matched = [...matchedCards, a, b];
+      const newPairs = [...pairs];
+      newPairs[turn]++;
       setMatchedCards(matched);
+      setPairs(newPairs);
       setActiveCards([]);
       if (
+        theme.players === 1 &&
         matched.length === deck.length &&
-        (best === null || newMoves < best)
+        (best === null || newMoves[0] < best)
       ) {
-        setBest(newMoves);
-        localStorage.setItem(bestKey, String(newMoves));
+        setBest(newMoves[0]);
+        localStorage.setItem(bestKey, String(newMoves[0]));
       }
     } else {
-      setTimeout(() => setActiveCards([]), 1000);
+      setTimeout(() => {
+        setActiveCards([]);
+        if (theme.players === 2) setTurn(1 - turn);
+      }, 1000);
     }
+  }
+
+  function plural(n: number, word: string) {
+    return `${n} ${word}${n === 1 ? "" : "s"}`;
+  }
+
+  function playerStat(p: number) {
+    const active = !won && turn === p;
+    return (
+      <p
+        className={`flex flex-col leading-tight transition-opacity ${
+          p === 0 ? "items-start" : "items-end"
+        } ${active || won ? "" : "opacity-40"}`}
+      >
+        <span className="flex items-center gap-1.5 text-xs uppercase tracking-wider">
+          {active && (
+            <span className="size-2 rounded-full bg-[#d4a537] shadow-[0_0_6px_#d4a537]"></span>
+          )}
+          Player {p + 1}
+        </span>
+        <span className="text-2xl font-semibold text-(--text-h)">
+          {pairs[p]}
+          <span className="ml-1 text-xs font-normal text-(--text)">
+            {pairs[p] === 1 ? "pair" : "pairs"}
+          </span>
+        </span>
+        <span className="text-xs">{plural(moves[p], "move")}</span>
+      </p>
+    );
+  }
+
+  function winMessage() {
+    if (theme.players === 1) return `You won in ${plural(moves[0], "move")}!`;
+    const [p1, p2] = pairs;
+    if (p1 === p2) return `It's a tie, ${plural(p1, "pair")} each!`;
+    return `Player ${p1 > p2 ? 1 : 2} wins, ${Math.max(p1, p2)} to ${Math.min(p1, p2)}!`;
   }
 
   return (
     <section className="relative">
-      <div className="absolute bottom-full mb-4 flex w-full justify-between">
+      <div className="absolute bottom-full mb-4 flex w-full items-end justify-between">
         <div className="flex items-end gap-4">
           <button
             type="button"
             aria-label="Back to menu"
-            className="text-2xl leading-tight text-(--text-h)"
+            className="cursor-pointer text-2xl leading-tight text-(--text-h)"
             onClick={theme.onBack}
           >
             ←
           </button>
-          <p className="flex flex-col items-start leading-tight">
-            <span className="text-xs uppercase tracking-wider">Moves</span>
+          {theme.players === 1 ? (
+            <p className="flex flex-col items-start leading-tight">
+              <span className="text-xs uppercase tracking-wider">Moves</span>
+              <span className="text-2xl font-semibold text-(--text-h)">
+                {moves[0]}
+              </span>
+            </p>
+          ) : (
+            playerStat(0)
+          )}
+        </div>
+        {theme.players === 1 ? (
+          <p className="flex flex-col items-end leading-tight">
+            <span className="text-xs uppercase tracking-wider">Best</span>
             <span className="text-2xl font-semibold text-(--text-h)">
-              {moves}
+              {best ?? "–"}
             </span>
           </p>
-        </div>
-        <p className="flex flex-col items-end leading-tight">
-          <span className="text-xs uppercase tracking-wider">Best</span>
-          <span className="text-2xl font-semibold text-(--text-h)">
-            {best ?? "–"}
-          </span>
-        </p>
+        ) : (
+          playerStat(1)
+        )}
       </div>
       <section className="cards-container gap-2 grid grid-cols-4 grid-rows-3">
         {deck.map((c, i) => {
@@ -140,7 +197,7 @@ const Start = (theme: Theme) => {
       </section>
       {won && (
         <div className="absolute top-full mt-4 flex w-full flex-col items-center gap-2">
-          <p className="text-(--text-h)">You won in {moves} moves!</p>
+          <p className="text-(--text-h)">{winMessage()}</p>
           <button
             type="button"
             onClick={playAgain}

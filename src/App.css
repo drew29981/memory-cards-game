@@ -126,3 +126,43 @@
     opacity: 0.9;
   }
 }
+
+.mode-toast {
+  animation: mode-toast 2.6s ease-out forwards;
+}
+
+@keyframes mode-toast {
+  0% {
+    opacity: 0;
+    transform: translateY(24px) scale(0.96);
+  }
+  12% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mode-toast {
+    animation-name: mode-toast-fade;
+  }
+}
+
+@keyframes mode-toast-fade {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  12%,
+  80% {
+    opacity: 1;
+  }
+}
