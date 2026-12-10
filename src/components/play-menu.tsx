@@ -32,7 +32,12 @@ const Menu = () => {
           </button>
         ))
       ) : (
-        <Start id={state}></Start>
+        <Start
+          id={state}
+          onBack={() => {
+            setState("menu");
+          }}
+        ></Start>
       )}
     </section>
   );
