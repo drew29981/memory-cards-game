@@ -1,7 +1,7 @@
 import spaceCardBack from "../assets/space-cards/00-card-back.svg";
 import medievalCardBack from "../assets/medieval-cards/00-card-back.svg";
 import Start from "./play-start";
-import { useRef, useState } from "react";
+import { useState } from "react";
 
 const themes = [
   { id: "space", name: "Space", image: spaceCardBack },
